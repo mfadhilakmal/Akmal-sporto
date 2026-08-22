@@ -1,0 +1,27 @@
+IMAGE NAMING GUIDE
+===================
+
+Place your photos/documentation in this folder using sequential names:
+
+  pictures1.jpg   -> Profile photo / official portrait (Hero)
+  pictures2.jpg   -> Campus / graduation documentation (Education)
+  pictures3.jpg   -> Model United Nations 2024 documentation (Experience)
+  pictures4.jpg   -> Village Development Program documentation (Experience)
+  pictures5.jpg   -> ISC 2024 poster award documentation (Achievements)
+  pictures6.jpg   -> HubSpot Academy certificate (Certifications)
+  pictures7.jpg   -> Canva Design School certificate (Certifications)
+  pictures8.jpg   -> Additional documentation (Gallery)
+  pictures9.jpg   -> Additional documentation (Gallery)
+  pictures10.jpg  -> Additional documentation (Gallery)
+  pictures11.jpg  -> Additional documentation (Gallery)
+
+Notes:
+- Use .jpg, .jpeg, or .png format.
+- If you use a different extension, update the "src" attribute in
+  index.html accordingly (e.g. images/pictures1.jpg -> images/pictures1.png).
+- Until an image is added, the site automatically shows a placeholder box
+  with its sequence number (see js/script.js).
+- Want to add a new photo slot? Copy a ".doc-photo-frame" block in
+  index.html and give it the next number (pictures12, pictures13, etc.).
+- This English version uses the exact same image filenames as the
+  Indonesian version, so you can reuse the same photos in both sites.
